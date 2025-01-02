@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const person = {
+        fullName: function (work) {
+          return `${this.firstName}   ${this.lastName}  ${work}`;
+        },
+      };
+
+      const person1 = {
+        firstName: "shubham",
+        lastName: "Paghadal",
+      };
+      
+      const person2 = {
+        firstName: "Raj",
+        lastName: "padasala",
+      };
+      
+console.log(person.fullName.call(person2, 'developer')); //use same method in different obj called call() mryhod .... pass any argument store value in stirng ' '
+console.log(person.fullName.apply(person1,['developerrr']));// use same method in different obj called call() mryhod ..... pass any argument store value in array ['','']
+let result = person.fullName.apply(person1,['developerrr']) //  here use bind method to creat a copy store in variable
+console.log(result);
+
+    </script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // function sum(a,b, callb){
+        // let s = a + b
+        // callb(s)
+        // }
+        // sum(2,3, val => console.log(val))
+
+
+
+        // 2 example
+
+        // Create an Array
+const myNumbers = [4, 1, -20, -7, 5, 9, -6];
+
+// Call removeNeg with a Callback
+const posNumbers = removeNeg(myNumbers, (x) => x >= 0);
+
+// Display Result
+console.log(posNumbers);
+
+
+// Remove negative numbers
+function removeNeg(numbers, callback) {
+  const myArray = [];
+  for (const x of numbers) {
+      myArray.push(x);
+  }
+  return myArray;
+}
+
+</script>
+</body>
+</html>

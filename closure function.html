@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>closure</title>
+</head>
+<body>
+    <button onclick="document.querySelector('#demo').innerHTML = store()">Click ME</button>
+    <p id="demo">0</p>
+<script>
+       function sum(){
+        let count = 5
+        return function() {
+        return count += 1
+        } 
+       }
+       
+   let store = sum()
+    //    console.log(store());  
+
+</script>
+</body>
+</html>

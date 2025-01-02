@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C TO F</title>
+</head>
+<body>
+  selsius :   <input type="number" name="" id="cls" placeholder="0">
+  farenhite :  <input type="number" name="" id="fhite" placeholder="32">
+
+  <button id="btn">Click</button>
+
+  <script>
+    let cls = document.getElementById('cls')
+
+    cls.addEventListener('input' , () => {
+        let c = cls.value
+        let f = (c * 9/5) + 32
+        fhite.value = f
+    }) 
+
+    let fhite = document.getElementById('fhite')
+    fhite.addEventListener('input' , () => {
+        let f = fhite.value
+        let c = (f - 32) *9/5
+    })
+    
+    let btn = document.getElementById('btn').addEventListener('click', () => {
+        function date() {
+       document.write('shubham')
+    }
+    date()
+    })
+    
+</script>
+</body>
+</html>
